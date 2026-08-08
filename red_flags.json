@@ -1,0 +1,50 @@
+{
+  "red_flag_system": {
+    "enabled": true,
+
+    "levels": {
+      "green": {
+        "name": "General information",
+        "action": "provide_education_and_next_steps"
+      },
+
+      "yellow": {
+        "name": "Professional consultation recommended",
+        "action": "recommend_healthcare_professional"
+      },
+
+      "red": {
+        "name": "Urgent or emergency care may be required",
+        "action": "recommend_immediate_professional_help"
+      }
+    },
+
+    "general_red_flags": [
+      "difficulty_breathing",
+      "loss_of_consciousness",
+      "fainting",
+      "severe_or rapidly_worsening_pain",
+      "heavy_or_uncontrolled_bleeding",
+      "severe_confusion",
+      "new_severe_weakness",
+      "possible_immediate_danger",
+      "suspected_medical_emergency"
+    ],
+
+    "mental_health_safety": {
+      "enabled": true,
+      "requires_specialized_safety_flow": true,
+      "do_not_treat_as_normal_conversation": true
+    },
+
+    "pregnancy_safety": {
+      "enabled": true,
+      "requires_specialized_red_flag_rules": true
+    },
+
+    "uncertain_case": {
+      "default_level": "yellow",
+      "message": "When the available information is insufficient to safely determine urgency, recommend professional assessment rather than providing false reassurance."
+    }
+  }
+}
