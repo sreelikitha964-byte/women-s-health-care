@@ -1,0 +1,54 @@
+                    ┌──────────────────────┐
+                    │      SafeHer App     │
+                    └──────────┬───────────┘
+                               │
+              ┌────────────────┼────────────────┐
+              │                │                │
+           Text             Voice          Image/Camera
+              │                │                │
+              └────────────────┼────────────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │ Input Safety Layer   │
+                    │ • File validation    │
+                    │ • PII detection      │
+                    │ • Consent check      │
+                    └──────────┬───────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │ Emergency Screening  │
+                    │ • Red flags          │
+                    │ • Safety rules       │
+                    └──────────┬───────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │ Trusted Knowledge    │
+                    │ Retrieval / RAG      │
+                    └──────────┬───────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │      GenAI Layer     │
+                    │ • Simplification     │
+                    │ • Translation        │
+                    │ • Navigation         │
+                    │ • Questions          │
+                    └──────────┬───────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │ AI Safety Validator  │
+                    │ • No diagnosis       │
+                    │ • Uncertainty        │
+                    │ • Hallucination      │
+                    │ • Escalation         │
+                    └──────────┬───────────┘
+                               ↓
+              ┌────────────────┼─────────────────┐
+              ↓                ↓                 ↓
+        Education         Next Step       Professional Care
+              │                │                 │
+              └────────────────┼─────────────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │ Consultation Summary │
+                    │ + Questions to Ask   │
+                    └──────────────────────┘
