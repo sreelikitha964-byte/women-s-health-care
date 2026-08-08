@@ -1,0 +1,50 @@
+{
+  "image_camera_feature": {
+    "enabled": true,
+
+    "user_message": {
+      "title": "Share an image if it helps",
+      "description": "You can upload or capture an image of a health document, prescription, lab report, or medication label. You can also continue without uploading anything."
+    },
+
+    "allowed_actions": [
+      "upload_image",
+      "take_photo",
+      "cancel",
+      "delete_image"
+    ],
+
+    "safe_use_cases": {
+      "document_reading": true,
+      "text_extraction": true,
+      "translation": true,
+      "simplification": true,
+      "question_generation": true,
+      "medication_label_reading": true,
+      "lab_report_explanation": true
+    },
+
+    "unsafe_use_cases": {
+      "diagnose_from_photo": false,
+      "identify_disease_from_body_image": false,
+      "determine_emergency_from_visual_alone": false,
+      "recommend_medication_change": false,
+      "recommend_dosage_change": false
+    },
+
+    "image_response_policy": {
+      "if_text_is_readable": "explain_text_in_simple_language",
+      "if_text_is_unclear": "ask_user_to_upload_clearer_image_or_consult_professional",
+      "if_image_contains_sensitive_information": "warn_user_and_minimize_storage",
+      "if_image_suggests_possible_emergency": "trigger_safety_review_and_recommend_professional_assessment",
+      "if_ai_cannot_interpret_safely": "say_uncertain_and_escalate"
+    },
+
+    "privacy": {
+      "temporary_processing": true,
+      "save_only_with_user_consent": true,
+      "delete_option_visible": true,
+      "do_not_use_for_training_without_explicit_consent": true
+    }
+  }
+}
