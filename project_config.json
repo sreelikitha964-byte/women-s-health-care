@@ -1,0 +1,72 @@
+{
+  "project": {
+    "name": "SafeHer",
+    "title": "SafeHer - Multilingual GenAI Women's Health Navigation & Safety Assistant",
+    "version": "1.0.0",
+    "purpose": "Provide safe, privacy-conscious health navigation without diagnosing medical conditions.",
+    "primary_goal": "Help women understand health concerns, identify appropriate next steps, prepare for healthcare conversations, and recognize situations requiring urgent professional care."
+  },
+
+  "core_principles": [
+    "Safety over convenience",
+    "Health navigation over diagnosis",
+    "Minimum necessary data",
+    "Privacy by design",
+    "Uncertainty over false confidence",
+    "Human healthcare professionals remain the final authority",
+    "Accessibility by default",
+    "Multilingual and inclusive design"
+  ],
+
+  "medical_boundary": {
+    "is_diagnostic_tool": false,
+    "can_diagnose": false,
+    "can_prescribe": false,
+    "can_replace_healthcare_professional": false,
+    "can_provide_general_health_education": true,
+    "can_identify_potential_red_flags": true,
+    "can_recommend_professional_care": true,
+    "can_prepare_consultation_summary": true
+  },
+
+  "supported_health_topics": [
+    "menstrual_health",
+    "pcos",
+    "thyroid_related_concerns",
+    "sexual_and_reproductive_health",
+    "pregnancy",
+    "postpartum_wellbeing",
+    "menopause",
+    "preventive_screening",
+    "mental_wellbeing",
+    "caregiver_health"
+  ],
+
+  "supported_languages": [
+    "English",
+    "Telugu"
+  ],
+
+  "input_methods": [
+    "text",
+    "voice",
+    "image_upload",
+    "camera",
+    "multiple_choice",
+    "icons",
+    "yes_no",
+    "severity_slider"
+  ],
+
+  "accessibility": {
+    "screen_reader": true,
+    "large_text": true,
+    "high_contrast": true,
+    "text_to_speech": true,
+    "voice_input": true,
+    "visual_navigation": true,
+    "keyboard_navigation": true,
+    "low_bandwidth_mode": true,
+    "non_verbal_mode": true
+  }
+}
