@@ -1,0 +1,70 @@
+{
+  "input_security": {
+    "allowed_inputs": {
+      "text": true,
+      "voice": true,
+      "image_upload": true,
+      "camera_capture": true,
+      "documents": true
+    },
+
+    "image_purposes": [
+      "read_medical_document",
+      "read_lab_report",
+      "read_prescription",
+      "read_medication_label",
+      "read_appointment_document",
+      "help_user_prepare_questions"
+    ],
+
+    "image_restrictions": {
+      "diagnosis_from_image": false,
+      "disease_identification_from_image": false,
+      "severity_determination_from_image": false,
+      "automatic_treatment_recommendation": false,
+      "automatic_medication_change": false
+    },
+
+    "sensitive_data_detection": {
+      "enabled": true,
+      "detect": [
+        "name",
+        "phone_number",
+        "email",
+        "address",
+        "government_id",
+        "medical_record_number",
+        "insurance_information",
+        "financial_information",
+        "password",
+        "authentication_code"
+      ],
+      "action": "warn_user_and_minimize_storage"
+    },
+
+    "malicious_file_protection": {
+      "enabled": true,
+      "max_file_size_mb": 10,
+      "allowed_image_types": [
+        "jpg",
+        "jpeg",
+        "png",
+        "webp"
+      ],
+      "allowed_document_types": [
+        "pdf"
+      ],
+      "scan_uploaded_files": true,
+      "reject_executable_files": true,
+      "reject_unknown_file_types": true
+    },
+
+    "privacy": {
+      "store_images_by_default": false,
+      "store_voice_by_default": false,
+      "store_conversation_by_default": false,
+      "user_can_delete_data": true,
+      "user_must_consent_before_storage": true
+    }
+  }
+}
