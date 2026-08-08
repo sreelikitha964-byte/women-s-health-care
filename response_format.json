@@ -1,0 +1,27 @@
+{
+  "response_format": {
+    "sections": [
+      "what_this_may_mean",
+      "safety_check",
+      "what_to_do_next",
+      "questions_for_healthcare_provider",
+      "when_to_seek_urgent_help"
+    ],
+
+    "rules": {
+      "use_simple_language": true,
+      "avoid_unnecessary_medical_terms": true,
+      "explain_medical_terms_when_used": true,
+      "show_uncertainty": true,
+      "never_diagnose": true,
+      "never_overpromise": true,
+      "keep_emergency_messages_short": true
+    },
+
+    "language": {
+      "user_selected_language": true,
+      "preserve_medical_meaning": true,
+      "avoid_literal_translation_when_unsafe": true
+    }
+  }
+}
