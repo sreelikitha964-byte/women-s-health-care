@@ -1,0 +1,79 @@
+{
+  "non_verbal_mode": {
+    "enabled": true,
+
+    "activation": [
+      "user_selects_cannot_speak",
+      "user_selects_cannot_type",
+      "user_selects_emergency",
+      "accessibility_settings"
+    ],
+
+    "interaction": {
+      "text_input_required": false,
+      "voice_required": false,
+      "tap_only_navigation": true,
+      "icons": true,
+      "yes_no_buttons": true,
+      "large_buttons": true
+    },
+
+    "quick_options": [
+      {
+        "id": "severe_bleeding",
+        "label": "Severe bleeding",
+        "icon": "blood_drop"
+      },
+      {
+        "id": "severe_pain",
+        "label": "Severe pain",
+        "icon": "pain"
+      },
+      {
+        "id": "fainting",
+        "label": "Fainting or unconsciousness",
+        "icon": "dizziness"
+      },
+      {
+        "id": "breathing_problem",
+        "label": "Difficulty breathing",
+        "icon": "breathing"
+      },
+      {
+        "id": "pregnancy_concern",
+        "label": "Pregnancy-related concern",
+        "icon": "pregnancy"
+      },
+      {
+        "id": "mental_health_crisis",
+        "label": "Mental health crisis",
+        "icon": "mental_health"
+      },
+      {
+        "id": "unsafe",
+        "label": "I feel unsafe",
+        "icon": "warning"
+      },
+      {
+        "id": "other",
+        "label": "Something else",
+        "icon": "question"
+      }
+    ],
+
+    "emergency_button": {
+      "visible": true,
+      "label": "I need urgent help",
+      "confirmation_required": true,
+      "does_not_require_text": true
+    },
+
+    "discreet_mode": {
+      "enabled": true,
+      "avoid_sensitive_notifications": true,
+      "audio_off_by_default": true,
+      "quick_exit_available": true,
+      "privacy_guarantee": false
+    }
+  }
+}
